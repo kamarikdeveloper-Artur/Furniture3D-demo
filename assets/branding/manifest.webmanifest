@@ -1,0 +1,25 @@
+{
+  "id": "/Furniture3D-demo/",
+  "name": "Furniture3D",
+  "short_name": "Furniture3D",
+  "lang": "uk",
+  "start_url": "/Furniture3D-demo/",
+  "scope": "/Furniture3D-demo/",
+  "display": "standalone",
+  "background_color": "#f5f3ff",
+  "theme_color": "#c6c6fd",
+  "icons": [
+    {
+      "src": "/Furniture3D-demo/assets/branding/IconApp192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Furniture3D-demo/assets/branding/IconApp512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
